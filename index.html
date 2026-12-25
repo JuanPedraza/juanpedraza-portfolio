@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Juan Pedraza | Ingeniero de Sistemas &amp; Analista de Soporte TI</title>
+<meta name="description" content="Portafolio de Juan Pedraza: soporte TI avanzado, automatización con Python y archivos .bat, análisis de datos con Excel y Google Sheets. Más de cinco años mejorando la experiencia del cliente interno y externo.">
+<meta name="author" content="Juan Pedraza">
+<meta name="theme-color" content="#421454">
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Juan Pedraza | Ingeniero de Sistemas &amp; Analista de Soporte TI">
+<meta property="og:description" content="Más de cinco años como analista de soporte TI avanzado: experiencia de cliente, automatización y análisis de datos para la toma de decisiones.">
+<meta property="og:image" content="https://juanpedraza.github.io/juanpedraza-portfolio/perfil.jpg">
+<meta property="og:locale" content="es_CO">
+<!-- Favicon -->
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<!-- Google Fonts: Poppins -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<!-- Estilos -->
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+<!-- NAV -->
+<nav>
+  <div class="nav-in">
+    <a class="logo" href="#top"><span class="logo-badge">JP</span> Juan Pedraza</a>
+    <div class="nav-links">
+      <a href="#perfil" data-i18n="nav.perfil">Perfil</a>
+      <a href="#habilidades" data-i18n="nav.habilidades">Habilidades</a>
+      <a href="#experiencia" data-i18n="nav.experiencia">Experiencia</a>
+      <a href="#proyectos" data-i18n="nav.proyectos">Proyectos</a>
+      <a href="#contacto" data-i18n="nav.contacto">Contacto</a>
+    </div>
+    <div class="nav-actions">
+      <div class="lang" role="group" aria-label="Idioma">
+        <button id="btn-es" class="active" onclick="setLang('es')">ES</button>
+        <button id="btn-en" onclick="setLang('en')">EN</button>
+      </div>
+      <a class="btn-cv" href="HV_Juan_Pedraza_ATS.pdf" download>
+        <i class="fas fa-file-arrow-down"></i><span data-i18n="nav.cv">Descargar CV</span>
+      </a>
+      <button class="burger" id="burger" aria-label="Menú" aria-expanded="false">
+        <i class="fas fa-bars"></i>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mmenu">
+    <a href="#perfil" data-i18n="nav.perfil">Perfil</a>
+    <a href="#habilidades" data-i18n="nav.habilidades">Habilidades</a>
+    <a href="#experiencia" data-i18n="nav.experiencia">Experiencia</a>
+    <a href="#proyectos" data-i18n="nav.proyectos">Proyectos</a>
+    <a href="#contacto" data-i18n="nav.contacto">Contacto</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero" id="top">
+  <div class="container hero-grid">
+    <div class="photo-wrap">
+      <div class="photo-ring"><img src="perfil.jpg" alt="Juan Pedraza"></div>
+      <span class="float-chip chip-1"><i class="fas fa-headset" style="color:var(--yellow);margin-right:6px"></i>Soporte TI avanzado</span>
+      <span class="float-chip chip-2"><i class="fab fa-python" style="color:var(--yellow);margin-right:6px"></i>Python · Pandas</span>
+      <span class="float-chip chip-3"><i class="fas fa-database" style="color:var(--yellow);margin-right:6px"></i>Análisis de datos</span>
+    </div>
+    <div>
+      <h1>Juan Pedraza</h1>
+      <h2 data-i18n="hero.sub">Ingeniero de Sistemas · Analista de Soporte TI</h2>
+      <p data-i18n="hero.tag">Más de cinco años como analista de soporte TI avanzado, mejorando la experiencia del cliente interno y externo y haciendo uso de herramientas tecnológicas como Excel y Google Sheets para el análisis de datos y la toma de decisiones.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-primary" href="HV_Juan_Pedraza_ATS.pdf" download><i class="fas fa-file-arrow-down"></i><span data-i18n="hero.cv">Descargar CV</span></a>
+        <a class="btn btn-outline" href="#experiencia"><i class="fas fa-briefcase"></i><span data-i18n="hero.exp">Ver experiencia</span></a>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-ind"><i class="fas fa-chevron-down"></i></div>
+</header>
+
+<!-- MÉTRICAS -->
+<section class="metrics">
+  <div class="container">
+    <div class="metrics-grid">
+      <div class="stat reveal"><div class="num"><span class="cnt" data-count="5">0</span>+</div><div class="lbl" data-i18n="m1.l">Años de trayectoria</div><div class="sub" data-i18n="m1.s">soporte TI, redes y análisis de datos</div></div>
+      <div class="stat reveal"><div class="num"><span class="cnt" data-count="5">0</span></div><div class="lbl" data-i18n="m2.l">Empresas</div><div class="sub" data-i18n="m2.s">donde he construido mi experiencia</div></div>
+      <div class="stat reveal"><div class="num"><span class="cnt" data-count="10">0</span>+</div><div class="lbl" data-i18n="m3.l">Herramientas y tecnologías</div><div class="sub" data-i18n="m3.s">operación, datos y nube</div></div>
+      <div class="stat reveal"><div class="num"><span class="cnt" data-count="4">0</span></div><div class="lbl" data-i18n="m4.l">Cursos de formación</div><div class="sub" data-i18n="m4.s">análisis de datos, Excel y Python</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- PERFIL -->
+<section id="perfil">
+  <div class="container perfil-grid">
+    <div class="reveal"><div class="icon-orb"><i class="fas fa-user-tie"></i></div></div>
+    <div class="perfil-text reveal">
+      <h2 class="sec" data-i18n="perfil.t">Perfil Profesional</h2>
+      <p data-i18n-html="perfil.p1">Ingeniero de Sistemas y Tecnólogo en Sistemas y Software con más de <strong>5 años de trayectoria</strong> en soporte TI avanzado, administración de infraestructura, gestión de incidentes y redes, orientado al estricto cumplimiento de SLA.</p>
+      <p data-i18n-html="perfil.p2">Sólidos fundamentos técnicos en computación en nube con gestión de instancias e IAM en <strong>AWS</strong>, manejo de Directorio Activo en modo consulta y redes VPN. Con competencias prácticas en automatización, creando archivos .bat para procesos repetitivos o de gran volumen de datos, y usando <strong>Python</strong> para optimizar el análisis de datos, enfocado en la resolución de problemas complejos, la optimización de procesos operativos y la continuidad del negocio.</p>
+    </div>
+  </div>
+</section>
+
+<!-- HABILIDADES -->
+<section class="skills" id="habilidades">
+  <div class="container">
+    <h2 class="sec on-dark" data-i18n="hab.t" style="display:block;text-align:center">Habilidades Técnicas</h2>
+    <p class="sec-sub on-dark" style="text-align:center" data-i18n="hab.s">Fortalezas organizadas alrededor de la operación, los datos y la mejora continua</p>
+    <div class="skills-grid">
+      <div class="skill-card reveal"><i class="fas fa-network-wired"></i><h3 data-i18n="hab1.t">Infraestructura y Redes</h3><p data-i18n="hab1.p">Directorio Activo (modo consulta), VPN, monitoreo de infraestructura, Service Desk, soporte L1/L2 y avanzado, gestión de SLA.</p></div>
+      <div class="skill-card reveal"><i class="fas fa-chart-simple"></i><h3 data-i18n="hab2.t">Análisis y Datos</h3><p data-i18n="hab2.p">Análisis de datos, KPI (SLA, productividad, calidad), Microsoft Excel avanzado, modelamiento de datos, reportes técnicos.</p></div>
+      <div class="skill-card reveal"><i class="fab fa-python"></i><h3 data-i18n="hab3.t">Automatización</h3><p data-i18n="hab3.p">Python (automatización y Pandas), Git, GitHub, generación de reportes y mejora de procesos.</p></div>
+      <div class="skill-card reveal"><i class="fas fa-cloud"></i><h3 data-i18n="hab4.t">Cloud y Plataformas</h3><p data-i18n="hab4.p">Fundamentos de AWS (instancias EC2, IAM), Microsoft 365, bases de conocimiento.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- PROYECTOS -->
+<section id="proyectos" style="background:var(--bg)">
+  <div class="container">
+    <h2 class="sec" data-i18n="proj.t">Proyectos</h2>
+    <p class="sec-sub" data-i18n="proj.s">Proyectos personales disponibles en GitHub</p>
+    <div class="proj-grid">
+      <article class="proj reveal">
+        <div class="proj-head"><i class="fas fa-file-invoice-dollar"></i></div>
+        <div class="proj-body">
+          <h3>MyDataApp — Gestor de recibos</h3>
+          <p data-i18n="proj1.p">Aplicación web full-stack para registrar y analizar recibos de servicios públicos: backend con FastAPI, SQLAlchemy y autenticación JWT; frontend con Angular, Bulma y gráficas con Plotly.js.</p>
+          <div class="tags"><span class="tag">FastAPI</span><span class="tag">Angular</span><span class="tag">JWT</span><span class="tag">Plotly.js</span></div>
+          <a class="proj-link" href="https://github.com/juanpedraza/MyDataApp" target="_blank" rel="noopener" data-i18n="proj.link">Ver repositorio<i class="fas fa-arrow-right"></i></a>
+        </div>
+      </article>
+      <article class="proj reveal">
+        <div class="proj-head"><i class="fas fa-database"></i></div>
+        <div class="proj-body">
+          <h3>CRUD Python · SQLite</h3>
+          <p data-i18n="proj2.p">Sistema CRUD completo sobre SQLite desde Python: creación, consulta, actualización y eliminación de registros con lógica de negocio básica.</p>
+          <div class="tags"><span class="tag">Python</span><span class="tag">SQLite</span><span class="tag">CRUD</span></div>
+          <a class="proj-link" href="https://github.com/juanpedraza/JuanPedraza" target="_blank" rel="noopener" data-i18n="proj.link">Ver repositorio<i class="fas fa-arrow-right"></i></a>
+        </div>
+      </article>
+      <article class="proj reveal">
+        <div class="proj-head"><i class="fas fa-laptop-code"></i></div>
+        <div class="proj-body">
+          <h3>HappyMoments</h3>
+          <p data-i18n="proj3.p">Maquetación web de un portafolio personal: estructura semántica en HTML, estilos en CSS y diseño adaptable a diferentes pantallas.</p>
+          <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">Responsive</span></div>
+          <a class="proj-link" href="https://github.com/juanpedraza/happymoments" target="_blank" rel="noopener" data-i18n="proj.link">Ver repositorio<i class="fas fa-arrow-right"></i></a>
+        </div>
+      </article>
+    </div>
+    <p class="proj-more"><a href="https://github.com/juanpedraza?tab=repositories" target="_blank" rel="noopener"><i class="fab fa-github"></i><span data-i18n="proj.more">Ver todos los repositorios en GitHub</span><i class="fas fa-arrow-right"></i></a></p>
+  </div>
+</section>
+
+<!-- EXPERIENCIA -->
+<section class="exp" id="experiencia">
+  <div class="container">
+    <h2 class="sec" data-i18n="exp.t" style="display:block;text-align:center">Experiencia Profesional</h2>
+    <p class="sec-sub" style="text-align:center" data-i18n="exp.s">Empresas donde he construido mi trayectoria en TI</p>
+    <div class="exp-grid">
+      <div class="company-card reveal"><div class="company-in"><i class="fas fa-building"></i><h3>Konecta</h3></div></div>
+      <div class="company-card reveal"><div class="company-in"><i class="fas fa-headset"></i><h3>Nexa BPO</h3></div></div>
+      <div class="company-card reveal"><div class="company-in"><i class="fas fa-users"></i><h3>#GOTEAM SAS</h3></div></div>
+      <div class="company-card reveal"><div class="company-in"><i class="fas fa-phone-alt"></i><h3>Platinum Contact Center</h3></div></div>
+      <div class="company-card reveal"><div class="company-in"><i class="fas fa-broadcast-tower"></i><h3>Azteca Comunicaciones</h3></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- EDUCACIÓN -->
+<section class="edu" id="educacion">
+  <div class="container">
+    <h2 class="sec on-dark" data-i18n="edu.t" style="display:block;text-align:center">Educación</h2>
+    <p class="sec-sub on-dark" style="text-align:center" data-i18n="edu.s">Formación académica y complementaria</p>
+    <div class="edu-grid">
+      <div class="edu-card reveal">
+        <h3>Corporación Unificada Nacional de Educación Superior (CUN)</h3>
+        <h4 data-i18n="edu1.a">Ingeniería de Sistemas</h4>
+        <p data-i18n="edu1.b">Estudios culminados · título en trámite de grado</p>
+        <h4 data-i18n="edu2.a">Técnico y Tecnólogo en Sistemas y Software</h4>
+        <p data-i18n="edu2.b">Doble titulación · ciclo propedéutico completado</p>
+      </div>
+      <div class="edu-card reveal">
+        <h3 data-i18n="edu3.t">Formación complementaria</h3>
+        <ul class="edu-list">
+          <li><i class="fas fa-certificate"></i><span>Análisis de Datos y Big Data — Colsubsidio CET (2024)</span></li>
+          <li><i class="fas fa-certificate"></i><span>Curso de Excel y Modelamiento de Datos — Colsubsidio CET (2024)</span></li>
+          <li><i class="fas fa-certificate"></i><span>Curso Profesional de Python — Código Facilito (2022)</span></li>
+          <li><i class="fas fa-certificate"></i><span>Python Esencial — LinkedIn (2022)</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACTO -->
+<footer class="contact" id="contacto">
+  <div class="container">
+    <h2 data-i18n="con.t">¿Hablamos?</h2>
+    <p data-i18n="con.s">Conéctate conmigo a través de mis redes profesionales</p>
+    <div class="socials">
+      <a class="social-btn" href="https://www.linkedin.com/in/juan-pedraza" target="_blank" rel="noopener" aria-label="LinkedIn">
+        <i class="fab fa-linkedin"></i><span data-i18n="con.btn">Abrir perfil</span><i class="fas fa-arrow-up-right-from-square"></i>
+      </a>
+      <a class="social-btn" href="https://github.com/juanpedraza" target="_blank" rel="noopener" aria-label="GitHub">
+        <i class="fab fa-github"></i><span data-i18n="con.btn">Abrir perfil</span><i class="fas fa-arrow-up-right-from-square"></i>
+      </a>
+    </div>
+    <div class="credit">
+      <p><span data-i18n="con.c1">Realizado y publicado por</span> <strong>Juan Pedraza</strong></p>
+      <p>© 2026 Juan Pedraza. <span data-i18n="con.c2">Todos los derechos reservados</span>.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Estadísticas de visitas (goatcounter) -->
+<script data-goatcounter="https://juanpedraza.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
